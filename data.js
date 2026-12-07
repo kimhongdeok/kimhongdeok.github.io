@@ -124,6 +124,9 @@ const RESEARCH = [
    pdf: 논문 PDF 파일 (예: "pdf/Kim_2024_Macromolecules.pdf") → DOI 옆에 PDF 다운로드 버튼이 생김.
         저장소에 pdf 폴더를 만들어 파일을 넣고 이 항목만 추가. 없으면 버튼이 안 보임. */
 const PUBS = [
+ {t:"Role of hardener backbone flexibility in the elastic response of epoxy thermosets: A molecular dynamics study",
+  a:["Hongdeok Kim†","Joonmyung Choi"],
+  j:"Macromolecular Rapid Communications", y:"2027", v:"Accepted", doi:""},   // DOI·권호·pdf는 출판 후 추가
  {t:"Molecular investigation on the transformation of carbon nanotube bundles into carbon fibers during annealing",
   a:["Yuri Jeon","Hongdeok Kim*","Joonmyung Choi"],
   j:"Small Methods", y:"2026", v:"e71233", doi:"10.1002/smtd.71233", pdf:"pdf/38_Jeon_2026_SmallMethods.pdf"},   // Early View: 호 배정 후 v를 "권(호), e71233"로 갱신
